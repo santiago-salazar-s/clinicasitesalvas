@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestión de paciente</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+<h1>Gestión de Pacientes</h1>
+
+<button class="btn-crear" onclick="abrirModalCrear()">➕ Crear Paciente</button>
+<a href="pacientes.html" class="btn">pacientes</a>
+  <a href="index.html" class="btn">INDEX</a>
+
+
+  
+  <a href="medicos.html" class="btn">medicos</a>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>documento</th>
+      <th>Nombres</th>
+      <th>Teléfono</th>
+      <th>Correo</th>
+      <th>Dirección</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody id="tabla-pacientes">
+    <!-- Se cargan dinámicamente -->
+  </tbody>
+</table>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close-modal" onclick="cerrarModal()">×</span>
+    <h2 id="modal-titulo">Crear Médico</h2>
+    <input type="text" id="documentos" placeholder="Documento" />
+    <input type="text" id="nombres" placeholder="Nombres" />
+    <input type="text" id="telefono" placeholder="Teléfono" />
+    <input type="email" id="correo" placeholder="Correo" />
+    <input type="text" id="direccion" placeholder="Dirección" />
+    <div class="modal-actions">
+      <button onclick="guardarPacientes()" class="btn-crear" id="btn-guardar">Guardar</button>
+    </div>
+  </div>
+</div>
+<script src="js/main1.js"></script>
+</body>
+</html>
